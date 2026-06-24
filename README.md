@@ -78,11 +78,10 @@
 
 ## 📌 Projets en avant
 
-- 🌐 [**portfolio**](https://github.com/MathieuDubernet/portfolio) — Mon site portfolio personnel
-- 🔫 [**Tourelle_TF2**](https://github.com/MathieuDubernet/Tourelle_TF2) — Tourelle airsoft motorisée (robotique embarquée)
 - 🤖 [**RoboticLearning**](https://github.com/MathieuDubernet/RoboticLearning) — Apprentissages et expérimentations en robotique
 - 🗄️ [**ProjetDB_Dubernet_Cavaignac**](https://github.com/MathieuDubernet/ProjetDB_Dubernet_Cavaignac) — Projet de base de données
 - ✅ [**cours-iut-tests-auto**](https://github.com/MathieuDubernet/cours-iut-tests-auto) — Tests automatisés (cours IUT)
+- 🔫 [**Tourelle_TF2**](https://github.com/MathieuDubernet/Tourelle_TF2) — Tourelle airsoft motorisée (robotique embarquée)
 
 ## 📊 Stats GitHub
 
